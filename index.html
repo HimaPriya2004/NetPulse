@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NetPulse | Network Issue Tracker</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: #e5edf8;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #0d1525;
+    border-bottom: 1px solid #23334c;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+nav a {
+    color: #dbeafe;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background: linear-gradient(135deg, #101d38, #102b50, #080d18);
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #60a5fa;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 720px;
+    margin: auto;
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+.tags {
+    margin: 25px 0;
+}
+
+.tags span {
+    display: inline-block;
+    background: #1e3a5f;
+    color: #93c5fd;
+    padding: 7px 15px;
+    border-radius: 20px;
+    margin: 5px;
+    font-size: 13px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    background: #3b82f6;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 1px solid #60a5fa;
+    color: #93c5fd;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+h2 {
+    font-size: 30px;
+    color: #93c5fd;
+    margin-bottom: 25px;
+}
+
+.intro {
+    background: #111c30;
+    padding: 30px;
+    border: 1px solid #253957;
+    border-radius: 12px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #111c30;
+    border: 1px solid #253957;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #60a5fa;
+}
+
+.card h3 {
+    color: #60a5fa;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #cbd5e1;
+    font-size: 15px;
+}
+
+.steps {
+    border-left: 3px solid #3b82f6;
+    padding-left: 25px;
+}
+
+.step {
+    margin-bottom: 25px;
+}
+
+.step h3 {
+    color: #60a5fa;
+}
+
+pre {
+    background: #111c30;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #253957;
+    overflow-x: auto;
+    color: #93c5fd;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #0d1525;
+    color: #94a3b8;
+    border-top: 1px solid #253957;
+}
+
+@media(max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">⚡ NetPulse</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#technology">Technology</a>
+        <a href="#setup">Setup</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <h1>NetPulse</h1>
+
+    <p>
+        Network Issue Tracker – A Python-based application
+        designed to register, manage, search, and monitor
+        network-related issues using Object-Oriented Programming
+        and SQLite.
+    </p>
+
+    <div class="tags">
+        <span>Python</span>
+        <span>OOP</span>
+        <span>SQLite</span>
+        <span>SQL</span>
+        <span>Git</span>
+    </div>
+
+    <a class="btn"
+       href="https://github.com/HimaPriya2004/NetPulse">
+       View Source Code
+    </a>
+
+    <a class="btn secondary"
+       href="#features">
+       Explore Project
+    </a>
+</header>
+
+<section id="about">
+    <h2>About the Project</h2>
+
+    <div class="intro">
+        <p>
+            NetPulse is a Python-based Network Issue Tracker
+            developed to organize and manage network-related
+            issues through a structured application.
+        </p>
+        <br>
+        <p>
+            The application uses Object-Oriented Programming
+            principles and an SQLite database to store and
+            manage issue records. It provides operations to
+            register, view, search, and update network issues.
+        </p>
+    </div>
+</section>
+
+<section id="features">
+    <h2>Key Features</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>📝 Issue Registration</h3>
+            <p>
+                Register new network-related issues and
+                store their information in the database.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📋 View Issues</h3>
+            <p>
+                View existing issue records stored in
+                the SQLite database.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔍 Search Issues</h3>
+            <p>
+                Search for specific issues using the
+                application's search functionality.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔄 Update Issues</h3>
+            <p>
+                Update issue information, including
+                severity and status.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🛡️ Input Validation</h3>
+            <p>
+                Validate user inputs to support
+                reliable data entry.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔐 Secure SQL Queries</h3>
+            <p>
+                Use parameterized SQL queries when
+                interacting with the database.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="technology">
+    <h2>Technology Stack</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>Core programming language used to develop the application.</p>
+        </div>
+
+        <div class="card">
+            <h3>Object-Oriented Programming</h3>
+            <p>Organizes application functionality using structured programming concepts.</p>
+        </div>
+
+        <div class="card">
+            <h3>SQLite</h3>
+            <p>Lightweight database used to store issue records.</p>
+        </div>
+
+        <div class="card">
+            <h3>SQL</h3>
+            <p>Used to perform database operations.</p>
+        </div>
+
+        <div class="card">
+            <h3>Git & GitHub</h3>
+            <p>Used for source-code management and project hosting.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="workflow">
+    <h2>How It Works</h2>
+
+    <div class="steps">
+
+        <div class="step">
+            <h3>01. Register</h3>
+            <p>Enter the details of a network-related issue.</p>
+        </div>
+
+        <div class="step">
+            <h3>02. Store</h3>
+            <p>Save issue information in the SQLite database.</p>
+        </div>
+
+        <div class="step">
+            <h3>03. Search & View</h3>
+            <p>Retrieve and search existing issue records.</p>
+        </div>
+
+        <div class="step">
+            <h3>04. Update</h3>
+            <p>Modify issue information and track its status.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="setup">
+    <h2>Run the Project Locally</h2>
+
+    <div class="intro">
+        <p>Follow these steps to run the Python application:</p>
+        <br>
+
+        <pre>
+1. Clone the repository
+
+git clone https://github.com/HimaPriya2004/NetPulse.git
+
+2. Navigate to the project folder
+
+cd NetPulse
+
+3. Run the application
+
+python main.py
+        </pre>
+
+        <br>
+
+        <p>
+            Requirements: Python installed on your system.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Project Repository</h2>
+
+    <div class="intro">
+        <p>
+            Explore the complete source code and project
+            documentation on GitHub.
+        </p>
+
+        <br>
+
+        <a class="btn"
+           href="https://github.com/HimaPriya2004/NetPulse">
+           Visit GitHub Repository →
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>NetPulse – Network Issue Tracker</p>
+    <p>Developed by Hima Priya | Python & SQLite Project</p>
+    <p>© 2026 NetPulse. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
